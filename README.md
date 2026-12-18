@@ -1,16 +1,13 @@
-## Hi there 👋
+# Yo, I'm SolarMaple44 🎸
 
-<!--
-**SolarMaple44/SolarMaple44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Weekend hacker.
 
-Here are some ideas to get you started:
+Sup! Security engineer — manga & gaming — native Dutch, fluent Italian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Latvian & Vietnamese speaker
+
+**These days:** Exploring clean code; Building a local-first app.
+
+**Interests:** open source and APIs
+
+Feel free to reach out if something here resonates.
